@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title | Apex Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 min-h-full flex flex-col">
+
+    <script src="assets/js/layout.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+<section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+        <h1 class="text-4xl font-extrabold tracking-tight">Our Global Infrastructure Portfolio</h1>
+        <div class="mt-6 flex justify-center space-x-3 flex-wrap gap-y-2">
+            <button class="filter-btn bg-amber-600 text-white px-4 py-2 rounded text-sm font-medium"
+                data-filter="all">All Projects</button>
+            <button class="filter-btn bg-white border px-4 py-2 rounded text-sm font-medium hover:bg-slate-100"
+                data-filter="structural">Structural</button>
+            <button class="filter-btn bg-white border px-4 py-2 rounded text-sm font-medium hover:bg-slate-100"
+                data-filter="transport">Transportation</button>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="portfolio-item structural bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+            <div class="h-48 bg-slate-800 p-6 flex flex-col justify-between text-white">
+                <span class="text-xs bg-amber-600 px-2 py-1 rounded self-start">Completed</span>
+                <i class="fa-solid fa-city text-5xl opacity-20 self-end"></i>
+            </div>
+            <div class="p-6">
+                <h3 class="text-lg font-bold">The Icon Tower Infrastructure</h3>
+                <p class="text-slate-600 text-xs mt-2">Comprehensive multi-level basement structural analysis and
+                    foundation matrix layout detailing execution.</p>
+            </div>
+        </div>
+        <div class="portfolio-item transport bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+            <div class="h-48 bg-slate-700 p-6 flex flex-col justify-between text-white">
+                <span class="text-xs bg-amber-600 px-2 py-1 rounded self-start">Active Deployment</span>
+                <i class="fa-solid fa-highway text-5xl opacity-20 self-end"></i>
+            </div>
+            <div class="p-6">
+                <h3 class="text-lg font-bold">Metropolitan Highway Link</h3>
+                <p class="text-slate-600 text-xs mt-2">Advanced rigid pavement engineering configuration designed to
+                    handle high capacity commercial vehicle logistics.</p>
+            </div>
+        </div>
+    </div>
+</section>
